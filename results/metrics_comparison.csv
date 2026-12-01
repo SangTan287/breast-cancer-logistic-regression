@@ -1,0 +1,3 @@
+Model,Accuracy (%),Precision (%),Recall (%),Specificity (%),F1_Score (%),ROC_AUC (%),TN,FP,FN,TP
+Custom Logistic Regression (NumPy GD),97.37,97.56,95.24,98.61,96.39,99.64,71,1,2,40
+Scikit-Learn LogisticRegression,96.49,97.5,92.86,98.61,95.12,99.6,71,1,3,39

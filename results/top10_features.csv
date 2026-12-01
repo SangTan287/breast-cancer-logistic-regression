@@ -1,0 +1,11 @@
+Rank,Feature,Weight,Abs_Weight
+1,texture_worst,1.33,1.33
+2,radius_se,1.1758,1.1758
+3,symmetry_worst,1.042,1.042
+4,radius_worst,0.9578,0.9578
+5,area_worst,0.935,0.935
+6,compactness_se,-0.9018,0.9018
+7,concave_points_mean,0.8788,0.8788
+8,area_se,0.8784,0.8784
+9,concavity_worst,0.8486,0.8486
+10,concave_points_worst,0.8175,0.8175
